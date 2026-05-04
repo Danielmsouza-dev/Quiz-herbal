@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Quiz Herbal - Plantas Medicinais</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <div class="bg-gradient"></div>
+    <div class="container">
+        <div id="screen-initial" class="screen active">
+            <div class="hero-card">
+                <div class="floating-leaves"></div>
+                <h1>🌿 Quiz Herbal</h1>
+                <p>Teste seus conhecimentos sobre plantas medicinais<br>e suba de nível!</p>
+                <button id="btn-start" class="btn-primary glow">🌱 Iniciar Jornada</button>
+            </div>
+        </div>
+
+        <div id="screen-name" class="screen">
+            <div class="card animate-in">
+                <h2>🍃 Como devo te chamar?</h2>
+                <input type="text" id="player-name" placeholder="Seu nome" maxlength="30" autocomplete="off">
+                <button id="btn-continue" class="btn-primary">Continuar →</button>
+            </div>
+        </div>
+
+        <div id="screen-quiz" class="screen">
+            <div class="quiz-panel">
+                <div class="stats-bar">
+                    <div class="level-badge" id="level-badge">FÁCIL</div>
+                    <div class="score-chip">🎯 <span id="level-score">0</span> / <span id="level-total">5</span></div>
+                    <div class="progress-chip">
+                        <div class="progress-bar-bg"><div id="progress-fill" class="progress-fill"></div></div>
+                        <span id="question-counter">1/5</span>
+                    </div>
+                </div>
+                <div class="question-card">
+                    <h2 id="question-text">Carregando...</h2>
+                    <div id="options-container" class="options-grid"></div>
+                </div>
+                <div class="quiz-footer" id="greeting-message"></div>
+            </div>
+        </div>
+
+        <div id="screen-transition" class="screen">
+            <div class="card transition-card">
+                <div class="emoji-big" id="transition-emoji">🌱</div>
+                <h2 id="transition-title">Continue assim!</h2>
+                <p id="transition-message"></p>
+                <button id="btn-next-level" class="btn-primary pulse">Próximo Nível →</button>
+            </div>
+        </div>
+
+        <div id="screen-success" class="screen">
+            <div class="card success-card">
+                <div class="confetti">🏆🌿🏆</div>
+                <h1>Parabéns, <span id="success-name"></span>!</h1>
+                <p>Você dominou todos os desafios e provou seu conhecimento em plantas medicinais.</p>
+                <button id="btn-play-again" class="btn-primary">🌿 Jogar Novamente</button>
+            </div>
+        </div>
+
+        <div id="screen-failure" class="screen">
+            <div class="card failure-card">
+                <div class="emoji-big">😔🍂</div>
+                <h2>Que pena, <span id="failure-name"></span>.</h2>
+                <p id="failure-message"></p>
+                <button id="btn-retry" class="btn-primary warning">🔄 Refazer Tentativa</button>
+                <div class="attempts-badge">⭐ Tentativas restantes: <span id="attempts-left">3</span></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
